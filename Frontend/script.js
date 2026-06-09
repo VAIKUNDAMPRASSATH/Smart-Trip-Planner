@@ -174,7 +174,7 @@ window.onload = async()=>{
 const response =
 await fetch(
 
-`http://localhost:5000/trips?userId=${userId}`
+`https://smart-trip-planner-t3oh.onrender.com/trips?userId=${userId}`
 
 );
 
@@ -255,7 +255,7 @@ userId
 
 
 let url =
-"http://localhost:5000/addTrip";
+"https://smart-trip-planner-t3oh.onrender.com/addTrip";
 
 
 let method =
@@ -267,7 +267,7 @@ if(editId){
 
 
 url =
-`http://localhost:5000/updateTrip/${editId}`;
+`https://smart-trip-planner-t3oh.onrender.com/updateTrip/${editId}`;
 
 
 method =
@@ -403,7 +403,7 @@ async function deleteTrip(id){
 
 await fetch(
 
-`http://localhost:5000/deleteTrip/${id}`,
+`https://smart-trip-planner-t3oh.onrender.com/deleteTrip/${id}`,
 
 {
 

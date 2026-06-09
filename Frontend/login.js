@@ -35,7 +35,7 @@ document.querySelector(
 const response =
 await fetch(
 
-"http://localhost:5000/login",
+"https://smart-trip-planner-t3oh.onrender.com/login",
 
 {
 

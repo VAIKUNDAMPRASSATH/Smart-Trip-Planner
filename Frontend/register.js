@@ -51,7 +51,7 @@ return;
 const response =
 await fetch(
 
-"http://localhost:5000/register",
+"https://smart-trip-planner-t3oh.onrender.com/register",
 
 {
 
